@@ -12,7 +12,7 @@ fail() { echo "FAIL: $1"; exit 1; }
 for d in hazir calisiyor bekliyor bitti dustu yayin; do
   "$PY" kadranlar/terminal.py "$d" desk-watch "some status" "started 14:07" "$T/$d.bin"
   n="$(wc -c < "$T/$d.bin")"
-  [ "$n" -gt 100 ] && [ "$n" -lt 20000 ] || fail "$d face is $n bytes"
+  if [ "$n" -le 100 ] || [ "$n" -ge 20000 ]; then fail "$d face is $n bytes"; fi
 done
 
 # dry run with made-up sessions: "waiting" must win over "working"
