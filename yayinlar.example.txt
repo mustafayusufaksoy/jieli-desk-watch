@@ -1,0 +1,3 @@
+# repo | workflow | name on the watch
+your-name/my-website | deploy.yml | website
+your-name/my-api | deploy.yml | api

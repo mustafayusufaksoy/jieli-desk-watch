@@ -1,0 +1,31 @@
+name: Device report / Cihaz raporu
+description: You tried it on a watch, and it worked or it didn't
+labels: [device-report]
+body:
+  - type: input
+    id: watch
+    attributes:
+      label: Watch / Saat
+      placeholder: "e.g. Havit M9030 Ultra, firmware 0.0.3"
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Phone app it uses / Kullandığı telefon uygulaması
+      placeholder: "e.g. HAVE FIT II"
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What worked? / Neler çalıştı?
+      options:
+        - label: It connects / Bağlanıyor
+        - label: A face uploads / Kadran yükleniyor
+        - label: The face looks right / Kadran doğru görünüyor
+        - label: Buttons reach the Mac / Tuşlar Mac'e ulaşıyor
+  - type: textarea
+    id: log
+    attributes:
+      label: Log / Günlük
+      description: Last lines of the log. Remove MAC addresses.
+      render: text

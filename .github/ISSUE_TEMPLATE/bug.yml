@@ -1,0 +1,23 @@
+name: Bug report / Hata bildirimi
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? / Ne oldu?
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Mac, macOS version and watch / Mac, macOS sürümü ve saat
+      placeholder: "e.g. MacBook Air M1, macOS 26.5, Havit M9030 Ultra"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log / Günlük
+      description: Last lines of ~/Library/Logs/saat-masa.log. Remove project names you don't want to share.
+      render: text

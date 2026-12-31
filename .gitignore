@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.app/
+*.log
+kadranlar/*.bin
+kadranlar/*.png
+yayinlar.txt
